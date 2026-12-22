@@ -1,16 +1,48 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Rejishanth36791/Rejishanth36791** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rejishanth 👋
 
-Here are some ideas to get you started:
+### Software Engineering Undergraduate
+Frontend Developer | Full-Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="YOUR_BANNER_IMAGE_URL" width="100%" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 BSc (Hons) Software Engineering Undergraduate
+- 💻 Interested in Web Development
+- 🌱 Learning React and TypeScript
+- 🚀 Building real-world software projects
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,java,spring,sql,git,github,vscode" />
+</p>
+
+## 🚀 Featured Projects
+
+### 🌍 Travel to Heaven
+Travel Blog and Community Platform
+
+### 💻 Reji Portfolio
+Personal Developer Portfolio
+
+### 🪑 WoodFlow
+Furniture Inventory Management System
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rejishanth36791&show_icons=true&theme=tokyonight" />
+</p>
+
+## 🤝 Connect With Me
+
+- LinkedIn
+- Portfolio
+- GitHub
